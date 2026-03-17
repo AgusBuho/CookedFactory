@@ -1,0 +1,285 @@
+# PlayCanvas API - Classes
+
+Source: https://api.playcanvas.com/engine/
+
+- **Animation** — https://api.playcanvas.com/engine/classes/Animation.html
+- **AnimationComponent** — https://api.playcanvas.com/engine/classes/AnimationComponent.html
+- **AnimationComponentSystem** — https://api.playcanvas.com/engine/classes/AnimationComponentSystem.html
+- **AnimationHandler** — https://api.playcanvas.com/engine/classes/AnimationHandler.html
+- **AnimationNode** — https://api.playcanvas.com/engine/classes/AnimationNode.html
+- **AnimBlendTree** — https://api.playcanvas.com/engine/classes/AnimBlendTree.html
+- **AnimBlendTree1D** — https://api.playcanvas.com/engine/classes/AnimBlendTree1D.html
+- **AnimBlendTreeCartesian2D** — https://api.playcanvas.com/engine/classes/AnimBlendTreeCartesian2D.html
+- **AnimBlendTreeDirect** — https://api.playcanvas.com/engine/classes/AnimBlendTreeDirect.html
+- **AnimBlendTreeDirectional2D** — https://api.playcanvas.com/engine/classes/AnimBlendTreeDirectional2D.html
+- **AnimComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/AnimComponent.html
+- **AnimComponentLayer** — https://api.playcanvas.com/engine/classes/AnimComponentLayer.html
+- **AnimComponentSystem** — https://api.playcanvas.com/engine/classes/AnimComponentSystem.html
+- **AnimCurve** — https://api.playcanvas.com/engine/classes/AnimCurve.html
+- **AnimData** — https://api.playcanvas.com/engine/classes/AnimData.html
+- **AnimEvents** — https://api.playcanvas.com/engine/classes/AnimEvents.html
+- **AnimNode** — https://api.playcanvas.com/engine/classes/AnimNode.html
+- **AnimState** — https://api.playcanvas.com/engine/classes/AnimState.html
+- **AnimStateGraph** — https://api.playcanvas.com/engine/classes/AnimStateGraph.html
+- **AnimTrack** — https://api.playcanvas.com/engine/classes/AnimTrack.html
+- **AnimTransition** — https://api.playcanvas.com/engine/classes/AnimTransition.html
+- **AppBase** **[fetched]** — https://api.playcanvas.com/engine/classes/AppBase.html
+- **AppBase** **[fetched]** — https://api.playcanvas.com/engine/classes/AppBase.html
+- **Application** **[fetched]** — https://api.playcanvas.com/engine/classes/Application.html
+- **ApplicationStats** — https://api.playcanvas.com/engine/classes/ApplicationStats.html
+- **AppOptions** — https://api.playcanvas.com/engine/classes/AppOptions.html
+- **Asset** **[fetched]** — https://api.playcanvas.com/engine/classes/Asset.html
+- **Asset** **[fetched]** — https://api.playcanvas.com/engine/classes/Asset.html
+- **AssetListLoader** — https://api.playcanvas.com/engine/classes/AssetListLoader.html
+- **AssetReference** — https://api.playcanvas.com/engine/classes/AssetReference.html
+- **AssetRegistry** **[fetched]** — https://api.playcanvas.com/engine/classes/AssetRegistry.html
+- **AssetRegistry** **[fetched]** — https://api.playcanvas.com/engine/classes/AssetRegistry.html
+- **AudioHandler** — https://api.playcanvas.com/engine/classes/AudioHandler.html
+- **AudioListenerComponent** — https://api.playcanvas.com/engine/classes/AudioListenerComponent.html
+- **AudioListenerComponentSystem** — https://api.playcanvas.com/engine/classes/AudioListenerComponentSystem.html
+- **BasisParser** — https://api.playcanvas.com/engine/classes/BasisParser.html
+- **Batch** — https://api.playcanvas.com/engine/classes/Batch.html
+- **BatchGroup** — https://api.playcanvas.com/engine/classes/BatchGroup.html
+- **BatchManager** — https://api.playcanvas.com/engine/classes/BatchManager.html
+- **BindBaseFormat** — https://api.playcanvas.com/engine/classes/BindBaseFormat.html
+- **BindGroupFormat** — https://api.playcanvas.com/engine/classes/BindGroupFormat.html
+- **BindStorageBufferFormat** — https://api.playcanvas.com/engine/classes/BindStorageBufferFormat.html
+- **BindStorageTextureFormat** — https://api.playcanvas.com/engine/classes/BindStorageTextureFormat.html
+- **BindTextureFormat** — https://api.playcanvas.com/engine/classes/BindTextureFormat.html
+- **BindUniformBufferFormat** — https://api.playcanvas.com/engine/classes/BindUniformBufferFormat.html
+- **BlendState** — https://api.playcanvas.com/engine/classes/BlendState.html
+- **BoundingBox** **[fetched]** — https://api.playcanvas.com/engine/classes/BoundingBox.html
+- **BoundingSphere** **[fetched]** — https://api.playcanvas.com/engine/classes/BoundingSphere.html
+- **BoxGeometry** — https://api.playcanvas.com/engine/classes/BoxGeometry.html
+- **ButtonComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/ButtonComponent.html
+- **ButtonComponentSystem** — https://api.playcanvas.com/engine/classes/ButtonComponentSystem.html
+- **CameraComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/CameraComponent.html
+- **CameraComponentSystem** — https://api.playcanvas.com/engine/classes/CameraComponentSystem.html
+- **CameraFrame** — https://api.playcanvas.com/engine/classes/CameraFrame.html
+- **CapsuleGeometry** — https://api.playcanvas.com/engine/classes/CapsuleGeometry.html
+- **CollisionComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/CollisionComponent.html
+- **CollisionComponentSystem** — https://api.playcanvas.com/engine/classes/CollisionComponentSystem.html
+- **Color** **[fetched]** — https://api.playcanvas.com/engine/classes/Color.html
+- **Component** — https://api.playcanvas.com/engine/classes/Component.html
+- **Component** — https://api.playcanvas.com/engine/classes/Component.html
+- **ComponentSystem** — https://api.playcanvas.com/engine/classes/ComponentSystem.html
+- **ComponentSystemRegistry** — https://api.playcanvas.com/engine/classes/ComponentSystemRegistry.html
+- **Compute** — https://api.playcanvas.com/engine/classes/Compute.html
+- **ConeBaseGeometry** — https://api.playcanvas.com/engine/classes/ConeBaseGeometry.html
+- **ConeGeometry** — https://api.playcanvas.com/engine/classes/ConeGeometry.html
+- **ContactPoint** — https://api.playcanvas.com/engine/classes/ContactPoint.html
+- **ContactResult** — https://api.playcanvas.com/engine/classes/ContactResult.html
+- **ContainerHandler** — https://api.playcanvas.com/engine/classes/ContainerHandler.html
+- **ContainerResource** — https://api.playcanvas.com/engine/classes/ContainerResource.html
+- **Controller** — https://api.playcanvas.com/engine/classes/Controller.html
+- **CubemapHandler** — https://api.playcanvas.com/engine/classes/CubemapHandler.html
+- **Curve** — https://api.playcanvas.com/engine/classes/Curve.html
+- **CurveSet** — https://api.playcanvas.com/engine/classes/CurveSet.html
+- **CylinderGeometry** — https://api.playcanvas.com/engine/classes/CylinderGeometry.html
+- **DdsParser** — https://api.playcanvas.com/engine/classes/DdsParser.html
+- **DepthState** — https://api.playcanvas.com/engine/classes/DepthState.html
+- **DomeGeometry** — https://api.playcanvas.com/engine/classes/DomeGeometry.html
+- **DrawCommands** — https://api.playcanvas.com/engine/classes/DrawCommands.html
+- **DualGestureSource** — https://api.playcanvas.com/engine/classes/DualGestureSource.html
+- **ElementComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/ElementComponent.html
+- **ElementComponentSystem** — https://api.playcanvas.com/engine/classes/ElementComponentSystem.html
+- **ElementDragHelper** — https://api.playcanvas.com/engine/classes/ElementDragHelper.html
+- **ElementInput** — https://api.playcanvas.com/engine/classes/ElementInput.html
+- **ElementInputEvent** — https://api.playcanvas.com/engine/classes/ElementInputEvent.html
+- **ElementMouseEvent** — https://api.playcanvas.com/engine/classes/ElementMouseEvent.html
+- **ElementSelectEvent** — https://api.playcanvas.com/engine/classes/ElementSelectEvent.html
+- **ElementTouchEvent** — https://api.playcanvas.com/engine/classes/ElementTouchEvent.html
+- **Entity** **[fetched]** — https://api.playcanvas.com/engine/classes/Entity.html
+- **Entity** **[fetched]** — https://api.playcanvas.com/engine/classes/Entity.html
+- **EventHandle** — https://api.playcanvas.com/engine/classes/EventHandle.html
+- **EventHandler** — https://api.playcanvas.com/engine/classes/EventHandler.html
+- **FloatPacking** — https://api.playcanvas.com/engine/classes/FloatPacking.html
+- **FlyController** — https://api.playcanvas.com/engine/classes/FlyController.html
+- **FocusController** — https://api.playcanvas.com/engine/classes/FocusController.html
+- **FogParams** — https://api.playcanvas.com/engine/classes/FogParams.html
+- **Font** — https://api.playcanvas.com/engine/classes/Font.html
+- **FontHandler** — https://api.playcanvas.com/engine/classes/FontHandler.html
+- **Frustum** — https://api.playcanvas.com/engine/classes/Frustum.html
+- **GamePad** — https://api.playcanvas.com/engine/classes/GamePad.html
+- **GamePadButton** — https://api.playcanvas.com/engine/classes/GamePadButton.html
+- **GamePads** **[fetched]** — https://api.playcanvas.com/engine/classes/GamePads.html
+- **GamepadSource** — https://api.playcanvas.com/engine/classes/GamepadSource.html
+- **Geometry** — https://api.playcanvas.com/engine/classes/Geometry.html
+- **Gizmo** — https://api.playcanvas.com/engine/classes/Gizmo.html
+- **GltfExporter** — https://api.playcanvas.com/engine/classes/GltfExporter.html
+- **GraphicsDevice** **[fetched]** — https://api.playcanvas.com/engine/classes/GraphicsDevice.html
+- **GraphNode** **[fetched]** — https://api.playcanvas.com/engine/classes/GraphNode.html
+- **GSplatComponent** — https://api.playcanvas.com/engine/classes/GSplatComponent.html
+- **GSplatComponentSystem** — https://api.playcanvas.com/engine/classes/GSplatComponentSystem.html
+- **GSplatContainer** — https://api.playcanvas.com/engine/classes/GSplatContainer.html
+- **GSplatFormat** — https://api.playcanvas.com/engine/classes/GSplatFormat.html
+- **GSplatParams** — https://api.playcanvas.com/engine/classes/GSplatParams.html
+- **GSplatProcessor** — https://api.playcanvas.com/engine/classes/GSplatProcessor.html
+- **HdrParser** — https://api.playcanvas.com/engine/classes/HdrParser.html
+- **Http** **[fetched]** — https://api.playcanvas.com/engine/classes/Http.html
+- **I18n** **[fetched]** — https://api.playcanvas.com/engine/classes/I18n.html
+- **ImgParser** — https://api.playcanvas.com/engine/classes/ImgParser.html
+- **IndexBuffer** — https://api.playcanvas.com/engine/classes/IndexBuffer.html
+- **InputConsumer** — https://api.playcanvas.com/engine/classes/InputConsumer.html
+- **InputController** — https://api.playcanvas.com/engine/classes/InputController.html
+- **InputDelta** — https://api.playcanvas.com/engine/classes/InputDelta.html
+- **InputFrame** — https://api.playcanvas.com/engine/classes/InputFrame.html
+- **InputSource** — https://api.playcanvas.com/engine/classes/InputSource.html
+- **Kernel** — https://api.playcanvas.com/engine/classes/Kernel.html
+- **Keyboard** **[fetched]** — https://api.playcanvas.com/engine/classes/Keyboard.html
+- **KeyboardEvent** — https://api.playcanvas.com/engine/classes/KeyboardEvent.html
+- **KeyboardMouseSource** — https://api.playcanvas.com/engine/classes/KeyboardMouseSource.html
+- **Ktx2Parser** — https://api.playcanvas.com/engine/classes/Ktx2Parser.html
+- **KtxParser** — https://api.playcanvas.com/engine/classes/KtxParser.html
+- **Layer** — https://api.playcanvas.com/engine/classes/Layer.html
+- **LayerComposition** — https://api.playcanvas.com/engine/classes/LayerComposition.html
+- **LayoutChildComponent** — https://api.playcanvas.com/engine/classes/LayoutChildComponent.html
+- **LayoutChildComponentSystem** — https://api.playcanvas.com/engine/classes/LayoutChildComponentSystem.html
+- **LayoutGroupComponent** — https://api.playcanvas.com/engine/classes/LayoutGroupComponent.html
+- **LayoutGroupComponentSystem** — https://api.playcanvas.com/engine/classes/LayoutGroupComponentSystem.html
+- **LightComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/LightComponent.html
+- **LightComponentSystem** — https://api.playcanvas.com/engine/classes/LightComponentSystem.html
+- **LightingParams** — https://api.playcanvas.com/engine/classes/LightingParams.html
+- **Lightmapper** — https://api.playcanvas.com/engine/classes/Lightmapper.html
+- **LitShaderOptions** — https://api.playcanvas.com/engine/classes/LitShaderOptions.html
+- **Mat3** — https://api.playcanvas.com/engine/classes/Mat3.html
+- **Mat4** **[fetched]** — https://api.playcanvas.com/engine/classes/Mat4.html
+- **Material** **[fetched]** — https://api.playcanvas.com/engine/classes/Material.html
+- **MaterialHandler** — https://api.playcanvas.com/engine/classes/MaterialHandler.html
+- **Mesh** **[fetched]** — https://api.playcanvas.com/engine/classes/Mesh.html
+- **MeshInstance** **[fetched]** — https://api.playcanvas.com/engine/classes/MeshInstance.html
+- **MiniStats** — https://api.playcanvas.com/engine/classes/MiniStats.html
+- **Model** — https://api.playcanvas.com/engine/classes/Model.html
+- **ModelComponent** — https://api.playcanvas.com/engine/classes/ModelComponent.html
+- **ModelComponentSystem** — https://api.playcanvas.com/engine/classes/ModelComponentSystem.html
+- **ModelHandler** — https://api.playcanvas.com/engine/classes/ModelHandler.html
+- **Morph** — https://api.playcanvas.com/engine/classes/Morph.html
+- **MorphInstance** — https://api.playcanvas.com/engine/classes/MorphInstance.html
+- **MorphTarget** — https://api.playcanvas.com/engine/classes/MorphTarget.html
+- **Mouse** **[fetched]** — https://api.playcanvas.com/engine/classes/Mouse.html
+- **MouseEvent** — https://api.playcanvas.com/engine/classes/MouseEvent.html
+- **MultiTouchSource** — https://api.playcanvas.com/engine/classes/MultiTouchSource.html
+- **OrbitController** — https://api.playcanvas.com/engine/classes/OrbitController.html
+- **OrientedBox** — https://api.playcanvas.com/engine/classes/OrientedBox.html
+- **OutlineRenderer** — https://api.playcanvas.com/engine/classes/OutlineRenderer.html
+- **ParticleSystemComponent** — https://api.playcanvas.com/engine/classes/ParticleSystemComponent.html
+- **ParticleSystemComponentSystem** — https://api.playcanvas.com/engine/classes/ParticleSystemComponentSystem.html
+- **Picker** — https://api.playcanvas.com/engine/classes/Picker.html
+- **Plane** **[fetched]** — https://api.playcanvas.com/engine/classes/Plane.html
+- **PlaneGeometry** — https://api.playcanvas.com/engine/classes/PlaneGeometry.html
+- **Pose** — https://api.playcanvas.com/engine/classes/Pose.html
+- **PostEffect** — https://api.playcanvas.com/engine/classes/PostEffect.html
+- **PostEffectQueue** — https://api.playcanvas.com/engine/classes/PostEffectQueue.html
+- **QuadRender** — https://api.playcanvas.com/engine/classes/QuadRender.html
+- **Quat** **[fetched]** — https://api.playcanvas.com/engine/classes/Quat.html
+- **Ray** **[fetched]** — https://api.playcanvas.com/engine/classes/Ray.html
+- **RaycastResult** — https://api.playcanvas.com/engine/classes/RaycastResult.html
+- **RefCountedObject** — https://api.playcanvas.com/engine/classes/RefCountedObject.html
+- **RenderComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/RenderComponent.html
+- **RenderComponentSystem** — https://api.playcanvas.com/engine/classes/RenderComponentSystem.html
+- **RenderHandler** — https://api.playcanvas.com/engine/classes/RenderHandler.html
+- **RenderTarget** **[fetched]** — https://api.playcanvas.com/engine/classes/RenderTarget.html
+- **ResourceHandler** — https://api.playcanvas.com/engine/classes/ResourceHandler.html
+- **ResourceLoader** — https://api.playcanvas.com/engine/classes/ResourceLoader.html
+- **RigidBodyComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/RigidBodyComponent.html
+- **RigidBodyComponentSystem** — https://api.playcanvas.com/engine/classes/RigidBodyComponentSystem.html
+- **RotateGizmo** — https://api.playcanvas.com/engine/classes/RotateGizmo.html
+- **ScaleGizmo** — https://api.playcanvas.com/engine/classes/ScaleGizmo.html
+- **Scene** **[fetched]** — https://api.playcanvas.com/engine/classes/Scene.html
+- **Scene** **[fetched]** — https://api.playcanvas.com/engine/classes/Scene.html
+- **SceneHandler** — https://api.playcanvas.com/engine/classes/SceneHandler.html
+- **SceneRegistry** — https://api.playcanvas.com/engine/classes/SceneRegistry.html
+- **SceneRegistryItem** — https://api.playcanvas.com/engine/classes/SceneRegistryItem.html
+- **ScopeId** — https://api.playcanvas.com/engine/classes/ScopeId.html
+- **ScopeSpace** — https://api.playcanvas.com/engine/classes/ScopeSpace.html
+- **ScreenComponent** — https://api.playcanvas.com/engine/classes/ScreenComponent.html
+- **ScreenComponentSystem** — https://api.playcanvas.com/engine/classes/ScreenComponentSystem.html
+- **Script** **[fetched]** — https://api.playcanvas.com/engine/classes/Script.html
+- **Script** **[fetched]** — https://api.playcanvas.com/engine/classes/Script.html
+- **ScriptAttributes** — https://api.playcanvas.com/engine/classes/ScriptAttributes.html
+- **ScriptComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/ScriptComponent.html
+- **ScriptComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/ScriptComponent.html
+- **ScriptComponentSystem** — https://api.playcanvas.com/engine/classes/ScriptComponentSystem.html
+- **ScriptHandler** — https://api.playcanvas.com/engine/classes/ScriptHandler.html
+- **ScriptRegistry** **[fetched]** — https://api.playcanvas.com/engine/classes/ScriptRegistry.html
+- **ScriptType** — https://api.playcanvas.com/engine/classes/ScriptType.html
+- **ScrollbarComponent** — https://api.playcanvas.com/engine/classes/ScrollbarComponent.html
+- **ScrollbarComponentSystem** — https://api.playcanvas.com/engine/classes/ScrollbarComponentSystem.html
+- **ScrollViewComponent** — https://api.playcanvas.com/engine/classes/ScrollViewComponent.html
+- **ScrollViewComponentSystem** — https://api.playcanvas.com/engine/classes/ScrollViewComponentSystem.html
+- **Shader** **[fetched]** — https://api.playcanvas.com/engine/classes/Shader.html
+- **ShaderChunkMap** — https://api.playcanvas.com/engine/classes/ShaderChunkMap.html
+- **ShaderChunks** — https://api.playcanvas.com/engine/classes/ShaderChunks.html
+- **ShaderMaterial** — https://api.playcanvas.com/engine/classes/ShaderMaterial.html
+- **SingleContactResult** — https://api.playcanvas.com/engine/classes/SingleContactResult.html
+- **SingleGestureSource** — https://api.playcanvas.com/engine/classes/SingleGestureSource.html
+- **Skeleton** — https://api.playcanvas.com/engine/classes/Skeleton.html
+- **Skin** — https://api.playcanvas.com/engine/classes/Skin.html
+- **SkinInstance** — https://api.playcanvas.com/engine/classes/SkinInstance.html
+- **Sky** — https://api.playcanvas.com/engine/classes/Sky.html
+- **Sound** — https://api.playcanvas.com/engine/classes/Sound.html
+- **SoundComponent** **[fetched]** — https://api.playcanvas.com/engine/classes/SoundComponent.html
+- **SoundComponentSystem** — https://api.playcanvas.com/engine/classes/SoundComponentSystem.html
+- **SoundInstance** — https://api.playcanvas.com/engine/classes/SoundInstance.html
+- **SoundInstance3d** — https://api.playcanvas.com/engine/classes/SoundInstance3d.html
+- **SoundManager** — https://api.playcanvas.com/engine/classes/SoundManager.html
+- **SoundSlot** — https://api.playcanvas.com/engine/classes/SoundSlot.html
+- **SphereGeometry** — https://api.playcanvas.com/engine/classes/SphereGeometry.html
+- **Sprite** — https://api.playcanvas.com/engine/classes/Sprite.html
+- **SpriteAnimationClip** — https://api.playcanvas.com/engine/classes/SpriteAnimationClip.html
+- **SpriteComponent** — https://api.playcanvas.com/engine/classes/SpriteComponent.html
+- **SpriteComponentSystem** — https://api.playcanvas.com/engine/classes/SpriteComponentSystem.html
+- **SpriteHandler** — https://api.playcanvas.com/engine/classes/SpriteHandler.html
+- **StandardMaterial** **[fetched]** — https://api.playcanvas.com/engine/classes/StandardMaterial.html
+- **StandardMaterialOptions** — https://api.playcanvas.com/engine/classes/StandardMaterialOptions.html
+- **StencilParameters** — https://api.playcanvas.com/engine/classes/StencilParameters.html
+- **StorageBuffer** — https://api.playcanvas.com/engine/classes/StorageBuffer.html
+- **Tags** — https://api.playcanvas.com/engine/classes/Tags.html
+- **Template** — https://api.playcanvas.com/engine/classes/Template.html
+- **Texture** **[fetched]** — https://api.playcanvas.com/engine/classes/Texture.html
+- **TextureAtlas** — https://api.playcanvas.com/engine/classes/TextureAtlas.html
+- **TextureAtlasHandler** — https://api.playcanvas.com/engine/classes/TextureAtlasHandler.html
+- **TextureHandler** — https://api.playcanvas.com/engine/classes/TextureHandler.html
+- **TextureParser** — https://api.playcanvas.com/engine/classes/TextureParser.html
+- **TextureView** — https://api.playcanvas.com/engine/classes/TextureView.html
+- **TorusGeometry** — https://api.playcanvas.com/engine/classes/TorusGeometry.html
+- **Touch** — https://api.playcanvas.com/engine/classes/Touch.html
+- **TouchDevice** **[fetched]** — https://api.playcanvas.com/engine/classes/TouchDevice.html
+- **TouchEvent** — https://api.playcanvas.com/engine/classes/TouchEvent.html
+- **Tracing** — https://api.playcanvas.com/engine/classes/Tracing.html
+- **TransformFeedback** — https://api.playcanvas.com/engine/classes/TransformFeedback.html
+- **TransformGizmo** — https://api.playcanvas.com/engine/classes/TransformGizmo.html
+- **TranslateGizmo** — https://api.playcanvas.com/engine/classes/TranslateGizmo.html
+- **Tri** — https://api.playcanvas.com/engine/classes/Tri.html
+- **Trigger** — https://api.playcanvas.com/engine/classes/Trigger.html
+- **UniformBufferFormat** — https://api.playcanvas.com/engine/classes/UniformBufferFormat.html
+- **UniformFormat** — https://api.playcanvas.com/engine/classes/UniformFormat.html
+- **UsdzExporter** — https://api.playcanvas.com/engine/classes/UsdzExporter.html
+- **Vec2** **[fetched]** — https://api.playcanvas.com/engine/classes/Vec2.html
+- **Vec3** **[fetched]** — https://api.playcanvas.com/engine/classes/Vec3.html
+- **Vec4** **[fetched]** — https://api.playcanvas.com/engine/classes/Vec4.html
+- **VertexBuffer** — https://api.playcanvas.com/engine/classes/VertexBuffer.html
+- **VertexFormat** — https://api.playcanvas.com/engine/classes/VertexFormat.html
+- **VertexIterator** — https://api.playcanvas.com/engine/classes/VertexIterator.html
+- **WasmModule** — https://api.playcanvas.com/engine/classes/WasmModule.html
+- **WebglGraphicsDevice** — https://api.playcanvas.com/engine/classes/WebglGraphicsDevice.html
+- **XrAnchor** — https://api.playcanvas.com/engine/classes/XrAnchor.html
+- **XrAnchors** — https://api.playcanvas.com/engine/classes/XrAnchors.html
+- **XrDomOverlay** — https://api.playcanvas.com/engine/classes/XrDomOverlay.html
+- **XrFinger** — https://api.playcanvas.com/engine/classes/XrFinger.html
+- **XrHand** — https://api.playcanvas.com/engine/classes/XrHand.html
+- **XrHitTest** — https://api.playcanvas.com/engine/classes/XrHitTest.html
+- **XrHitTestSource** — https://api.playcanvas.com/engine/classes/XrHitTestSource.html
+- **XrImageTracking** — https://api.playcanvas.com/engine/classes/XrImageTracking.html
+- **XrInput** — https://api.playcanvas.com/engine/classes/XrInput.html
+- **XrInputSource** — https://api.playcanvas.com/engine/classes/XrInputSource.html
+- **XrJoint** — https://api.playcanvas.com/engine/classes/XrJoint.html
+- **XrLightEstimation** — https://api.playcanvas.com/engine/classes/XrLightEstimation.html
+- **XrManager** **[fetched]** — https://api.playcanvas.com/engine/classes/XrManager.html
+- **XrMesh** — https://api.playcanvas.com/engine/classes/XrMesh.html
+- **XrMeshDetection** — https://api.playcanvas.com/engine/classes/XrMeshDetection.html
+- **XrPlane** — https://api.playcanvas.com/engine/classes/XrPlane.html
+- **XrPlaneDetection** — https://api.playcanvas.com/engine/classes/XrPlaneDetection.html
+- **XrTrackedImage** — https://api.playcanvas.com/engine/classes/XrTrackedImage.html
+- **XrView** — https://api.playcanvas.com/engine/classes/XrView.html
+- **XrViews** — https://api.playcanvas.com/engine/classes/XrViews.html

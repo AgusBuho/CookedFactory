@@ -1,0 +1,5954 @@
+[
+  {
+    "name": "AppBase",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AppBase.html",
+    "fetched": true
+  },
+  {
+    "name": "Scene",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Scene.html",
+    "fetched": true
+  },
+  {
+    "name": "Entity",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Entity.html",
+    "fetched": true
+  },
+  {
+    "name": "Component",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Component.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "Script",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Script.html",
+    "fetched": true
+  },
+  {
+    "name": "AssetRegistry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AssetRegistry.html",
+    "fetched": true
+  },
+  {
+    "name": "Asset",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Asset.html",
+    "fetched": true
+  },
+  {
+    "name": "Animation",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Animation.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimationComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimationComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimationComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimationComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimationHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimationHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimationNode",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimationNode.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimBlendTree",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimBlendTree.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimBlendTree1D",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimBlendTree1D.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimBlendTreeCartesian2D",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimBlendTreeCartesian2D.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimBlendTreeDirect",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimBlendTreeDirect.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimBlendTreeDirectional2D",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimBlendTreeDirectional2D.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "AnimComponentLayer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimComponentLayer.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimCurve",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimCurve.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimData",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimData.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimEvents",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimEvents.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimNode",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimNode.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimState",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimState.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimStateGraph",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimStateGraph.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimTrack",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimTrack.html",
+    "fetched": false
+  },
+  {
+    "name": "AnimTransition",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AnimTransition.html",
+    "fetched": false
+  },
+  {
+    "name": "Skeleton",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Skeleton.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_BLEND_1D",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_BLEND_1D.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_BLEND_2D_CARTESIAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_BLEND_2D_CARTESIAN.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_BLEND_2D_DIRECTIONAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_BLEND_2D_DIRECTIONAL.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_BLEND_DIRECT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_BLEND_DIRECT.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_EQUAL_TO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_EQUAL_TO.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_GREATER_THAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_GREATER_THAN.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_GREATER_THAN_EQUAL_TO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_GREATER_THAN_EQUAL_TO.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_INTERRUPTION_NEXT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_INTERRUPTION_NEXT.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_INTERRUPTION_NEXT_PREV",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_INTERRUPTION_NEXT_PREV.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_INTERRUPTION_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_INTERRUPTION_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_INTERRUPTION_PREV",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_INTERRUPTION_PREV.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_INTERRUPTION_PREV_NEXT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_INTERRUPTION_PREV_NEXT.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_LAYER_ADDITIVE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_LAYER_ADDITIVE.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_LAYER_OVERWRITE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_LAYER_OVERWRITE.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_LESS_THAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_LESS_THAN.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_LESS_THAN_EQUAL_TO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_LESS_THAN_EQUAL_TO.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_NOT_EQUAL_TO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_NOT_EQUAL_TO.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_PARAMETER_BOOLEAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_PARAMETER_BOOLEAN.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_PARAMETER_FLOAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_PARAMETER_FLOAT.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_PARAMETER_INTEGER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_PARAMETER_INTEGER.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_PARAMETER_TRIGGER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_PARAMETER_TRIGGER.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_STATE_ANY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_STATE_ANY.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_STATE_END",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_STATE_END.html",
+    "fetched": false
+  },
+  {
+    "name": "ANIM_STATE_START",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ANIM_STATE_START.html",
+    "fetched": false
+  },
+  {
+    "name": "INTERPOLATION_CUBIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INTERPOLATION_CUBIC.html",
+    "fetched": false
+  },
+  {
+    "name": "INTERPOLATION_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INTERPOLATION_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "INTERPOLATION_STEP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INTERPOLATION_STEP.html",
+    "fetched": false
+  },
+  {
+    "name": "Asset",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Asset.html",
+    "fetched": false
+  },
+  {
+    "name": "AssetListLoader",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AssetListLoader.html",
+    "fetched": false
+  },
+  {
+    "name": "AssetReference",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AssetReference.html",
+    "fetched": false
+  },
+  {
+    "name": "AssetRegistry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AssetRegistry.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_ANIMATION",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_ANIMATION.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_AUDIO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_AUDIO.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_CONTAINER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_CONTAINER.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_CSS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_CSS.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_CUBEMAP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_CUBEMAP.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_HTML",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_HTML.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_IMAGE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_IMAGE.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_JSON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_JSON.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_MATERIAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_MATERIAL.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_MODEL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_MODEL.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_SCRIPT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_SCRIPT.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_SHADER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_SHADER.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_TEXT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_TEXT.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_TEXTURE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_TEXTURE.html",
+    "fetched": false
+  },
+  {
+    "name": "ASSET_TEXTUREATLAS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASSET_TEXTUREATLAS.html",
+    "fetched": false
+  },
+  {
+    "name": "Tracing",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Tracing.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_ASSETS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_ASSETS.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_BINDGROUP_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_BINDGROUP_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_BINDGROUPFORMAT_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_BINDGROUPFORMAT_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_COMPUTEPIPELINE_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_COMPUTEPIPELINE_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_ELEMENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_ELEMENT.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_GPU_TIMINGS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_GPU_TIMINGS.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_OCTREE_RESOURCES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_OCTREE_RESOURCES.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_PIPELINELAYOUT_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_PIPELINELAYOUT_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_ACTION",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_ACTION.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_FRAME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_FRAME.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_FRAME_TIME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_FRAME_TIME.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_PASS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_PASS.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_PASS_DETAIL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_PASS_DETAIL.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_QUEUE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_QUEUE.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDER_TARGET_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDER_TARGET_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_RENDERPIPELINE_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_RENDERPIPELINE_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_SHADER_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_SHADER_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_SHADER_COMPILE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_SHADER_COMPILE.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_TEXTURE_ALLOC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_TEXTURE_ALLOC.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_TEXTURES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_TEXTURES.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_VRAM_IB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_VRAM_IB.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_VRAM_SB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_VRAM_SB.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_VRAM_TEXTURE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_VRAM_TEXTURE.html",
+    "fetched": false
+  },
+  {
+    "name": "TRACEID_VRAM_VB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TRACEID_VRAM_VB.html",
+    "fetched": false
+  },
+  {
+    "name": "GltfExporter",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GltfExporter.html",
+    "fetched": false
+  },
+  {
+    "name": "UsdzExporter",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/UsdzExporter.html",
+    "fetched": false
+  },
+  {
+    "name": "Gizmo",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Gizmo.html",
+    "fetched": false
+  },
+  {
+    "name": "RotateGizmo",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RotateGizmo.html",
+    "fetched": false
+  },
+  {
+    "name": "ScaleGizmo",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScaleGizmo.html",
+    "fetched": false
+  },
+  {
+    "name": "TransformGizmo",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TransformGizmo.html",
+    "fetched": false
+  },
+  {
+    "name": "TranslateGizmo",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TranslateGizmo.html",
+    "fetched": false
+  },
+  {
+    "name": "Batch",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Batch.html",
+    "fetched": false
+  },
+  {
+    "name": "BatchGroup",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BatchGroup.html",
+    "fetched": false
+  },
+  {
+    "name": "BatchManager",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BatchManager.html",
+    "fetched": false
+  },
+  {
+    "name": "BindBaseFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindBaseFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BindGroupFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindGroupFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BindStorageBufferFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindStorageBufferFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BindStorageTextureFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindStorageTextureFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BindTextureFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindTextureFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BindUniformBufferFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BindUniformBufferFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "BlendState",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BlendState.html",
+    "fetched": false
+  },
+  {
+    "name": "BoxGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BoxGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "CameraComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CameraComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "CameraComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CameraComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "CameraFrame",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CameraFrame.html",
+    "fetched": false
+  },
+  {
+    "name": "CapsuleGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CapsuleGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "ConeGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ConeGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "ContainerHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ContainerHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "ContainerResource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ContainerResource.html",
+    "fetched": false
+  },
+  {
+    "name": "CubemapHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CubemapHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "CylinderGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CylinderGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "DepthState",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/DepthState.html",
+    "fetched": false
+  },
+  {
+    "name": "DomeGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/DomeGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "DrawCommands",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/DrawCommands.html",
+    "fetched": false
+  },
+  {
+    "name": "FogParams",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/FogParams.html",
+    "fetched": false
+  },
+  {
+    "name": "Geometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Geometry.html",
+    "fetched": false
+  },
+  {
+    "name": "GraphicsDevice",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GraphicsDevice.html",
+    "fetched": true
+  },
+  {
+    "name": "GSplatComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatContainer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatContainer.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatParams",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatParams.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatProcessor",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GSplatProcessor.html",
+    "fetched": false
+  },
+  {
+    "name": "IndexBuffer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/IndexBuffer.html",
+    "fetched": false
+  },
+  {
+    "name": "Layer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Layer.html",
+    "fetched": false
+  },
+  {
+    "name": "LayerComposition",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LayerComposition.html",
+    "fetched": false
+  },
+  {
+    "name": "LightComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LightComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "LightComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LightComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "LightingParams",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LightingParams.html",
+    "fetched": false
+  },
+  {
+    "name": "Lightmapper",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Lightmapper.html",
+    "fetched": false
+  },
+  {
+    "name": "LitShaderOptions",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LitShaderOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "Material",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Material.html",
+    "fetched": true
+  },
+  {
+    "name": "MaterialHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MaterialHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "Mesh",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Mesh.html",
+    "fetched": true
+  },
+  {
+    "name": "MeshInstance",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MeshInstance.html",
+    "fetched": true
+  },
+  {
+    "name": "Model",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Model.html",
+    "fetched": false
+  },
+  {
+    "name": "ModelComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ModelComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ModelComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ModelComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ModelHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ModelHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "Morph",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Morph.html",
+    "fetched": false
+  },
+  {
+    "name": "MorphInstance",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MorphInstance.html",
+    "fetched": false
+  },
+  {
+    "name": "MorphTarget",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MorphTarget.html",
+    "fetched": false
+  },
+  {
+    "name": "OutlineRenderer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/OutlineRenderer.html",
+    "fetched": false
+  },
+  {
+    "name": "ParticleSystemComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ParticleSystemComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ParticleSystemComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ParticleSystemComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "Picker",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Picker.html",
+    "fetched": false
+  },
+  {
+    "name": "PlaneGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/PlaneGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "PostEffect",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/PostEffect.html",
+    "fetched": false
+  },
+  {
+    "name": "PostEffectQueue",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/PostEffectQueue.html",
+    "fetched": false
+  },
+  {
+    "name": "QuadRender",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/QuadRender.html",
+    "fetched": false
+  },
+  {
+    "name": "RenderComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RenderComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "RenderComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RenderComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "RenderHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RenderHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "RenderTarget",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RenderTarget.html",
+    "fetched": true
+  },
+  {
+    "name": "Scene",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Scene.html",
+    "fetched": false
+  },
+  {
+    "name": "SceneHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SceneHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "SceneRegistry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SceneRegistry.html",
+    "fetched": false
+  },
+  {
+    "name": "SceneRegistryItem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SceneRegistryItem.html",
+    "fetched": false
+  },
+  {
+    "name": "ScopeId",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScopeId.html",
+    "fetched": false
+  },
+  {
+    "name": "ScopeSpace",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScopeSpace.html",
+    "fetched": false
+  },
+  {
+    "name": "Shader",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Shader.html",
+    "fetched": true
+  },
+  {
+    "name": "ShaderChunkMap",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ShaderChunkMap.html",
+    "fetched": false
+  },
+  {
+    "name": "ShaderChunks",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ShaderChunks.html",
+    "fetched": false
+  },
+  {
+    "name": "ShaderMaterial",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ShaderMaterial.html",
+    "fetched": false
+  },
+  {
+    "name": "Skin",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Skin.html",
+    "fetched": false
+  },
+  {
+    "name": "SkinInstance",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SkinInstance.html",
+    "fetched": false
+  },
+  {
+    "name": "Sky",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Sky.html",
+    "fetched": false
+  },
+  {
+    "name": "SphereGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SphereGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "Sprite",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Sprite.html",
+    "fetched": false
+  },
+  {
+    "name": "SpriteAnimationClip",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SpriteAnimationClip.html",
+    "fetched": false
+  },
+  {
+    "name": "SpriteComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SpriteComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "SpriteComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SpriteComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "SpriteHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SpriteHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "StandardMaterial",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/StandardMaterial.html",
+    "fetched": true
+  },
+  {
+    "name": "StandardMaterialOptions",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/StandardMaterialOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "StencilParameters",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/StencilParameters.html",
+    "fetched": false
+  },
+  {
+    "name": "StorageBuffer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/StorageBuffer.html",
+    "fetched": false
+  },
+  {
+    "name": "Texture",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Texture.html",
+    "fetched": true
+  },
+  {
+    "name": "TextureAtlas",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TextureAtlas.html",
+    "fetched": false
+  },
+  {
+    "name": "TextureAtlasHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TextureAtlasHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "TextureHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TextureHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "TextureView",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TextureView.html",
+    "fetched": false
+  },
+  {
+    "name": "TorusGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TorusGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "TransformFeedback",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TransformFeedback.html",
+    "fetched": false
+  },
+  {
+    "name": "UniformBufferFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/UniformBufferFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "UniformFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/UniformFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "VertexBuffer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/VertexBuffer.html",
+    "fetched": false
+  },
+  {
+    "name": "VertexFormat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/VertexFormat.html",
+    "fetched": false
+  },
+  {
+    "name": "VertexIterator",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/VertexIterator.html",
+    "fetched": false
+  },
+  {
+    "name": "WebglGraphicsDevice",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/WebglGraphicsDevice.html",
+    "fetched": false
+  },
+  {
+    "name": "ADDRESS_CLAMP_TO_EDGE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ADDRESS_CLAMP_TO_EDGE.html",
+    "fetched": false
+  },
+  {
+    "name": "ADDRESS_MIRRORED_REPEAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ADDRESS_MIRRORED_REPEAT.html",
+    "fetched": false
+  },
+  {
+    "name": "ADDRESS_REPEAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ADDRESS_REPEAT.html",
+    "fetched": false
+  },
+  {
+    "name": "ASPECT_AUTO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASPECT_AUTO.html",
+    "fetched": false
+  },
+  {
+    "name": "ASPECT_MANUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ASPECT_MANUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "BAKE_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BAKE_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "BAKE_COLORDIR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BAKE_COLORDIR.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_ADDITIVE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_ADDITIVE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_ADDITIVEALPHA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_ADDITIVEALPHA.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_MAX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_MAX.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_MIN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_MIN.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_MULTIPLICATIVE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_MULTIPLICATIVE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_MULTIPLICATIVE2X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_MULTIPLICATIVE2X.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_NORMAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_NORMAL.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_PREMULTIPLIED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_PREMULTIPLIED.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_SCREEN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_SCREEN.html",
+    "fetched": false
+  },
+  {
+    "name": "BLEND_SUBTRACTIVE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLEND_SUBTRACTIVE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDEQUATION_ADD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDEQUATION_ADD.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDEQUATION_MAX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDEQUATION_MAX.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDEQUATION_MIN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDEQUATION_MIN.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDEQUATION_REVERSE_SUBTRACT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDEQUATION_REVERSE_SUBTRACT.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDEQUATION_SUBTRACT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDEQUATION_SUBTRACT.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_CONSTANT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_CONSTANT.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_DST_ALPHA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_DST_ALPHA.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_DST_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_DST_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE_MINUS_CONSTANT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE_MINUS_CONSTANT.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE_MINUS_DST_ALPHA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE_MINUS_DST_ALPHA.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE_MINUS_DST_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE_MINUS_DST_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE_MINUS_SRC_ALPHA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE_MINUS_SRC_ALPHA.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ONE_MINUS_SRC_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ONE_MINUS_SRC_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_SRC_ALPHA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_SRC_ALPHA.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_SRC_ALPHA_SATURATE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_SRC_ALPHA_SATURATE.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_SRC_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_SRC_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "BLENDMODE_ZERO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLENDMODE_ZERO.html",
+    "fetched": false
+  },
+  {
+    "name": "BLUR_BOX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLUR_BOX.html",
+    "fetched": false
+  },
+  {
+    "name": "BLUR_GAUSSIAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BLUR_GAUSSIAN.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFER_DYNAMIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFER_DYNAMIC.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFER_GPUDYNAMIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFER_GPUDYNAMIC.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFER_STATIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFER_STATIC.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFER_STREAM",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFER_STREAM.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_COPY_DST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_COPY_DST.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_COPY_SRC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_COPY_SRC.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_INDEX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_INDEX.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_READ",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_READ.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_UNIFORM",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_UNIFORM.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_VERTEX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_VERTEX.html",
+    "fetched": false
+  },
+  {
+    "name": "BUFFERUSAGE_WRITE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUFFERUSAGE_WRITE.html",
+    "fetched": false
+  },
+  {
+    "name": "CLEARFLAG_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CLEARFLAG_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "CLEARFLAG_DEPTH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CLEARFLAG_DEPTH.html",
+    "fetched": false
+  },
+  {
+    "name": "CLEARFLAG_STENCIL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CLEARFLAG_STENCIL.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_NEGX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_NEGX.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_NEGY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_NEGY.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_NEGZ",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_NEGZ.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_POSX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_POSX.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_POSY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_POSY.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEFACE_POSZ",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEFACE_POSZ.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEPROJ_BOX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEPROJ_BOX.html",
+    "fetched": false
+  },
+  {
+    "name": "CUBEPROJ_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CUBEPROJ_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "CULLFACE_BACK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CULLFACE_BACK.html",
+    "fetched": false
+  },
+  {
+    "name": "CULLFACE_FRONT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CULLFACE_FRONT.html",
+    "fetched": false
+  },
+  {
+    "name": "CULLFACE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CULLFACE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_ADD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_ADD.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_MAX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_MAX.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_MIN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_MIN.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_MUL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_MUL.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_OVERLAY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_OVERLAY.html",
+    "fetched": false
+  },
+  {
+    "name": "DETAILMODE_SCREEN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DETAILMODE_SCREEN.html",
+    "fetched": false
+  },
+  {
+    "name": "DEVICETYPE_NULL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DEVICETYPE_NULL.html",
+    "fetched": false
+  },
+  {
+    "name": "DEVICETYPE_WEBGL2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DEVICETYPE_WEBGL2.html",
+    "fetched": false
+  },
+  {
+    "name": "DEVICETYPE_WEBGPU",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DEVICETYPE_WEBGPU.html",
+    "fetched": false
+  },
+  {
+    "name": "DISPLAYFORMAT_HDR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISPLAYFORMAT_HDR.html",
+    "fetched": false
+  },
+  {
+    "name": "DISPLAYFORMAT_LDR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISPLAYFORMAT_LDR.html",
+    "fetched": false
+  },
+  {
+    "name": "DISPLAYFORMAT_LDR_SRGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISPLAYFORMAT_LDR_SRGB.html",
+    "fetched": false
+  },
+  {
+    "name": "DITHER_BAYER8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DITHER_BAYER8.html",
+    "fetched": false
+  },
+  {
+    "name": "DITHER_BLUENOISE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DITHER_BLUENOISE.html",
+    "fetched": false
+  },
+  {
+    "name": "DITHER_IGNNOISE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DITHER_IGNNOISE.html",
+    "fetched": false
+  },
+  {
+    "name": "DITHER_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DITHER_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "EMITTERSHAPE_BOX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/EMITTERSHAPE_BOX.html",
+    "fetched": false
+  },
+  {
+    "name": "EMITTERSHAPE_SPHERE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/EMITTERSHAPE_SPHERE.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_LINEAR_MIPMAP_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_LINEAR_MIPMAP_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_LINEAR_MIPMAP_NEAREST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_LINEAR_MIPMAP_NEAREST.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_NEAREST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_NEAREST.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_NEAREST_MIPMAP_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_NEAREST_MIPMAP_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "FILTER_NEAREST_MIPMAP_NEAREST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILTER_NEAREST_MIPMAP_NEAREST.html",
+    "fetched": false
+  },
+  {
+    "name": "FOG_EXP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FOG_EXP.html",
+    "fetched": false
+  },
+  {
+    "name": "FOG_EXP2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FOG_EXP2.html",
+    "fetched": false
+  },
+  {
+    "name": "FOG_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FOG_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "FOG_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FOG_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "FRESNEL_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FRESNEL_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "FRESNEL_SCHLICK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FRESNEL_SCHLICK.html",
+    "fetched": false
+  },
+  {
+    "name": "FRONTFACE_CCW",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FRONTFACE_CCW.html",
+    "fetched": false
+  },
+  {
+    "name": "FRONTFACE_CW",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FRONTFACE_CW.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_ALWAYS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_ALWAYS.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_EQUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_EQUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_GREATER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_GREATER.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_GREATEREQUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_GREATEREQUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_LESS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_LESS.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_LESSEQUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_LESSEQUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_NEVER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_NEVER.html",
+    "fetched": false
+  },
+  {
+    "name": "FUNC_NOTEQUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FUNC_NOTEQUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "GAMMA_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GAMMA_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "GAMMA_SRGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GAMMA_SRGB.html",
+    "fetched": false
+  },
+  {
+    "name": "GSPLAT_STREAM_INSTANCE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GSPLAT_STREAM_INSTANCE.html",
+    "fetched": false
+  },
+  {
+    "name": "GSPLAT_STREAM_RESOURCE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GSPLAT_STREAM_RESOURCE.html",
+    "fetched": false
+  },
+  {
+    "name": "GSPLATDATA_COMPACT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GSPLATDATA_COMPACT.html",
+    "fetched": false
+  },
+  {
+    "name": "GSPLATDATA_LARGE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/GSPLATDATA_LARGE.html",
+    "fetched": false
+  },
+  {
+    "name": "INDEXFORMAT_UINT16",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INDEXFORMAT_UINT16.html",
+    "fetched": false
+  },
+  {
+    "name": "INDEXFORMAT_UINT32",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INDEXFORMAT_UINT32.html",
+    "fetched": false
+  },
+  {
+    "name": "INDEXFORMAT_UINT8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/INDEXFORMAT_UINT8.html",
+    "fetched": false
+  },
+  {
+    "name": "LAYERID_DEPTH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LAYERID_DEPTH.html",
+    "fetched": false
+  },
+  {
+    "name": "LAYERID_IMMEDIATE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LAYERID_IMMEDIATE.html",
+    "fetched": false
+  },
+  {
+    "name": "LAYERID_SKYBOX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LAYERID_SKYBOX.html",
+    "fetched": false
+  },
+  {
+    "name": "LAYERID_UI",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LAYERID_UI.html",
+    "fetched": false
+  },
+  {
+    "name": "LAYERID_WORLD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LAYERID_WORLD.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTFALLOFF_INVERSESQUARED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTFALLOFF_INVERSESQUARED.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTFALLOFF_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTFALLOFF_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTSHAPE_DISK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTSHAPE_DISK.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTSHAPE_PUNCTUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTSHAPE_PUNCTUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTSHAPE_RECT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTSHAPE_RECT.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTSHAPE_SPHERE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTSHAPE_SPHERE.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTTYPE_DIRECTIONAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTTYPE_DIRECTIONAL.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTTYPE_OMNI",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTTYPE_OMNI.html",
+    "fetched": false
+  },
+  {
+    "name": "LIGHTTYPE_SPOT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/LIGHTTYPE_SPOT.html",
+    "fetched": false
+  },
+  {
+    "name": "ORIENTATION_HORIZONTAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ORIENTATION_HORIZONTAL.html",
+    "fetched": false
+  },
+  {
+    "name": "ORIENTATION_VERTICAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ORIENTATION_VERTICAL.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLEORIENTATION_EMITTER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLEORIENTATION_EMITTER.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLEORIENTATION_SCREEN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLEORIENTATION_SCREEN.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLEORIENTATION_WORLD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLEORIENTATION_WORLD.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLESORT_DISTANCE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLESORT_DISTANCE.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLESORT_NEWER_FIRST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLESORT_NEWER_FIRST.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLESORT_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLESORT_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "PARTICLESORT_OLDER_FIRST",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PARTICLESORT_OLDER_FIRST.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_111110F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_111110F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ASTC_4x4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ASTC_4x4.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ASTC_4x4_SRGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ASTC_4x4_SRGB.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ATC_RGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ATC_RGB.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ATC_RGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ATC_RGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_BC6F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_BC6F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_BC6UF",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_BC6UF.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_BC7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_BC7.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_BC7_SRGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_BC7_SRGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DEPTH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DEPTH.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DEPTH16",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DEPTH16.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DEPTHSTENCIL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DEPTHSTENCIL.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT1_SRGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT1_SRGB.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT3.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT3_SRGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT3_SRGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT5.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_DXT5_SRGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_DXT5_SRGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ETC1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ETC1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ETC2_RGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ETC2_RGB.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ETC2_RGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ETC2_RGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ETC2_SRGB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ETC2_SRGB.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_ETC2_SRGBA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_ETC2_SRGBA.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_PVRTC_2BPP_RGB_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_PVRTC_2BPP_RGB_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_PVRTC_2BPP_RGBA_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_PVRTC_2BPP_RGBA_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_PVRTC_4BPP_RGB_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_PVRTC_4BPP_RGB_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_PVRTC_4BPP_RGBA_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_PVRTC_4BPP_RGBA_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R16F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R16I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R16I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R16U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R16U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R32F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R32I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R32I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R32U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R32U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R8.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R8I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R8I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_R8U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_R8U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG16F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG16I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG16I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG16U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG16U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG32F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG32I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG32I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG32U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG32U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG8.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG8I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG8I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG8S",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG8S.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RG8U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RG8U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB10A2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB10A2.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB10A2U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB10A2U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB16F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB32F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB565",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB565.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB8.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGB9E5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGB9E5.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA16F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA16I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA16I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA16U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA16U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA32F.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA32I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA32I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA32U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA32U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA4.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA5551",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA5551.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA8.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA8I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA8I.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA8S",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA8S.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_RGBA8U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_RGBA8U.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_SRGB8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_SRGB8.html",
+    "fetched": false
+  },
+  {
+    "name": "PIXELFORMAT_SRGBA8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PIXELFORMAT_SRGBA8.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_LINELOOP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_LINELOOP.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_LINES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_LINES.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_LINESTRIP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_LINESTRIP.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_POINTS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_POINTS.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_TRIANGLES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_TRIANGLES.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_TRIFAN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_TRIFAN.html",
+    "fetched": false
+  },
+  {
+    "name": "PRIMITIVE_TRISTRIP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PRIMITIVE_TRISTRIP.html",
+    "fetched": false
+  },
+  {
+    "name": "PROJECTION_ORTHOGRAPHIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PROJECTION_ORTHOGRAPHIC.html",
+    "fetched": false
+  },
+  {
+    "name": "PROJECTION_PERSPECTIVE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PROJECTION_PERSPECTIVE.html",
+    "fetched": false
+  },
+  {
+    "name": "RENDERSTYLE_POINTS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/RENDERSTYLE_POINTS.html",
+    "fetched": false
+  },
+  {
+    "name": "RENDERSTYLE_SOLID",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/RENDERSTYLE_SOLID.html",
+    "fetched": false
+  },
+  {
+    "name": "RENDERSTYLE_WIREFRAME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/RENDERSTYLE_WIREFRAME.html",
+    "fetched": false
+  },
+  {
+    "name": "SAMPLETYPE_DEPTH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SAMPLETYPE_DEPTH.html",
+    "fetched": false
+  },
+  {
+    "name": "SAMPLETYPE_FLOAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SAMPLETYPE_FLOAT.html",
+    "fetched": false
+  },
+  {
+    "name": "SAMPLETYPE_INT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SAMPLETYPE_INT.html",
+    "fetched": false
+  },
+  {
+    "name": "SAMPLETYPE_UINT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SAMPLETYPE_UINT.html",
+    "fetched": false
+  },
+  {
+    "name": "SAMPLETYPE_UNFILTERABLE_FLOAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SAMPLETYPE_UNFILTERABLE_FLOAT.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR0.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR1.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR10",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR10.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR11",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR11.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR12",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR12.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR13",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR13.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR14",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR14.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR15",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR15.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR2.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR3.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR4.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR5.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR6",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR6.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR7.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR8.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_ATTR9",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_ATTR9.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_BLENDINDICES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_BLENDINDICES.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_BLENDWEIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_BLENDWEIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_COLOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_COLOR.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_NORMAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_NORMAL.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_POSITION",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_POSITION.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TANGENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TANGENT.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD0.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD1.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD2.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD3.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD4.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD5.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD6",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD6.html",
+    "fetched": false
+  },
+  {
+    "name": "SEMANTIC_TEXCOORD7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SEMANTIC_TEXCOORD7.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADER_FORWARD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADER_FORWARD.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERLANGUAGE_GLSL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERLANGUAGE_GLSL.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERLANGUAGE_WGSL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERLANGUAGE_WGSL.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_ALBEDO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_ALBEDO.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_AO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_AO.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_EMISSION",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_EMISSION.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_FORWARD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_FORWARD.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_GLOSS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_GLOSS.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_LIGHTING",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_LIGHTING.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_METALNESS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_METALNESS.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_OPACITY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_OPACITY.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_SPECULARITY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_SPECULARITY.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_UV0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_UV0.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERPASS_WORLDNORMAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERPASS_WORLDNORMAL.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERSTAGE_COMPUTE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERSTAGE_COMPUTE.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERSTAGE_FRAGMENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERSTAGE_FRAGMENT.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADERSTAGE_VERTEX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADERSTAGE_VERTEX.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_CASCADE_0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_CASCADE_0.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_CASCADE_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_CASCADE_1.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_CASCADE_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_CASCADE_2.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_CASCADE_3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_CASCADE_3.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_CASCADE_ALL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_CASCADE_ALL.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF1_16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF1_16F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF1_32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF1_32F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF3_16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF3_16F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF3_32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF3_32F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF5_16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF5_16F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCF5_32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCF5_32F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_PCSS_32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_PCSS_32F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_VSM_16F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_VSM_16F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOW_VSM_32F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOW_VSM_32F.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOWUPDATE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOWUPDATE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOWUPDATE_REALTIME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOWUPDATE_REALTIME.html",
+    "fetched": false
+  },
+  {
+    "name": "SHADOWUPDATE_THISFRAME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SHADOWUPDATE_THISFRAME.html",
+    "fetched": false
+  },
+  {
+    "name": "SKYTYPE_BOX",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SKYTYPE_BOX.html",
+    "fetched": false
+  },
+  {
+    "name": "SKYTYPE_DOME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SKYTYPE_DOME.html",
+    "fetched": false
+  },
+  {
+    "name": "SKYTYPE_INFINITE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SKYTYPE_INFINITE.html",
+    "fetched": false
+  },
+  {
+    "name": "SORTMODE_BACK2FRONT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SORTMODE_BACK2FRONT.html",
+    "fetched": false
+  },
+  {
+    "name": "SORTMODE_FRONT2BACK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SORTMODE_FRONT2BACK.html",
+    "fetched": false
+  },
+  {
+    "name": "SORTMODE_MANUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SORTMODE_MANUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "SORTMODE_MATERIALMESH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SORTMODE_MATERIALMESH.html",
+    "fetched": false
+  },
+  {
+    "name": "SORTMODE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SORTMODE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "SPECOCC_AO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPECOCC_AO.html",
+    "fetched": false
+  },
+  {
+    "name": "SPECOCC_GLOSSDEPENDENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPECOCC_GLOSSDEPENDENT.html",
+    "fetched": false
+  },
+  {
+    "name": "SPECOCC_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPECOCC_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "SPRITE_RENDERMODE_SIMPLE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPRITE_RENDERMODE_SIMPLE.html",
+    "fetched": false
+  },
+  {
+    "name": "SPRITE_RENDERMODE_SLICED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPRITE_RENDERMODE_SLICED.html",
+    "fetched": false
+  },
+  {
+    "name": "SPRITE_RENDERMODE_TILED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPRITE_RENDERMODE_TILED.html",
+    "fetched": false
+  },
+  {
+    "name": "SPRITETYPE_ANIMATED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPRITETYPE_ANIMATED.html",
+    "fetched": false
+  },
+  {
+    "name": "SPRITETYPE_SIMPLE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SPRITETYPE_SIMPLE.html",
+    "fetched": false
+  },
+  {
+    "name": "SSAOTYPE_COMBINE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SSAOTYPE_COMBINE.html",
+    "fetched": false
+  },
+  {
+    "name": "SSAOTYPE_LIGHTING",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SSAOTYPE_LIGHTING.html",
+    "fetched": false
+  },
+  {
+    "name": "SSAOTYPE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SSAOTYPE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_DECREMENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_DECREMENT.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_DECREMENTWRAP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_DECREMENTWRAP.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_INCREMENT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_INCREMENT.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_INCREMENTWRAP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_INCREMENTWRAP.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_INVERT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_INVERT.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_KEEP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_KEEP.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_REPLACE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_REPLACE.html",
+    "fetched": false
+  },
+  {
+    "name": "STENCILOP_ZERO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/STENCILOP_ZERO.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_1D",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_1D.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_2D",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_2D.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_2D_ARRAY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_2D_ARRAY.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_3D",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_3D.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_CUBE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_CUBE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREDIMENSION_CUBE_ARRAY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREDIMENSION_CUBE_ARRAY.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURELOCK_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURELOCK_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURELOCK_READ",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURELOCK_READ.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURELOCK_WRITE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURELOCK_WRITE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREPROJECTION_CUBE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREPROJECTION_CUBE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREPROJECTION_EQUIRECT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREPROJECTION_EQUIRECT.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREPROJECTION_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREPROJECTION_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTUREPROJECTION_OCTAHEDRAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTUREPROJECTION_OCTAHEDRAL.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURETYPE_DEFAULT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURETYPE_DEFAULT.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURETYPE_RGBE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURETYPE_RGBE.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURETYPE_RGBM",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURETYPE_RGBM.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURETYPE_RGBP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURETYPE_RGBP.html",
+    "fetched": false
+  },
+  {
+    "name": "TEXTURETYPE_SWIZZLEGGGR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TEXTURETYPE_SWIZZLEGGGR.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_ACES",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_ACES.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_ACES2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_ACES2.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_FILMIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_FILMIC.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_HEJL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_HEJL.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_NEUTRAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_NEUTRAL.html",
+    "fetched": false
+  },
+  {
+    "name": "TONEMAP_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TONEMAP_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_FLOAT16",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_FLOAT16.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_FLOAT32",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_FLOAT32.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_INT16",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_INT16.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_INT32",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_INT32.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_INT8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_INT8.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_UINT16",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_UINT16.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_UINT32",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_UINT32.html",
+    "fetched": false
+  },
+  {
+    "name": "TYPE_UINT8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/TYPE_UINT8.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_BOOL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_BOOL.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_BVEC2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_BVEC2.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_BVEC3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_BVEC3.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_BVEC4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_BVEC4.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_FLOAT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_FLOAT.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_INT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_INT.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_IVEC2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_IVEC2.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_IVEC3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_IVEC3.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_IVEC4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_IVEC4.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_MAT2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_MAT2.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_MAT3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_MAT3.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_MAT4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_MAT4.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_UINT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_UINT.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_UVEC2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_UVEC2.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_UVEC3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_UVEC3.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_UVEC4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_UVEC4.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_VEC2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_VEC2.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_VEC3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_VEC3.html",
+    "fetched": false
+  },
+  {
+    "name": "UNIFORMTYPE_VEC4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/UNIFORMTYPE_VEC4.html",
+    "fetched": false
+  },
+  {
+    "name": "VIEW_CENTER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/VIEW_CENTER.html",
+    "fetched": false
+  },
+  {
+    "name": "VIEW_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/VIEW_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "VIEW_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/VIEW_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "WORKBUFFER_UPDATE_ALWAYS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/WORKBUFFER_UPDATE_ALWAYS.html",
+    "fetched": false
+  },
+  {
+    "name": "WORKBUFFER_UPDATE_AUTO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/WORKBUFFER_UPDATE_AUTO.html",
+    "fetched": false
+  },
+  {
+    "name": "WORKBUFFER_UPDATE_ONCE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/WORKBUFFER_UPDATE_ONCE.html",
+    "fetched": false
+  },
+  {
+    "name": "calculateNormals",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/calculateNormals.html",
+    "fetched": false
+  },
+  {
+    "name": "calculateTangents",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/calculateTangents.html",
+    "fetched": false
+  },
+  {
+    "name": "createGraphicsDevice",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/createGraphicsDevice.html",
+    "fetched": false
+  },
+  {
+    "name": "drawQuadWithShader",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/drawQuadWithShader.html",
+    "fetched": false
+  },
+  {
+    "name": "reprojectTexture",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/reprojectTexture.html",
+    "fetched": false
+  },
+  {
+    "name": "Controller",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Controller.html",
+    "fetched": false
+  },
+  {
+    "name": "GamePad",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GamePad.html",
+    "fetched": false
+  },
+  {
+    "name": "GamePadButton",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GamePadButton.html",
+    "fetched": false
+  },
+  {
+    "name": "GamePads",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GamePads.html",
+    "fetched": true
+  },
+  {
+    "name": "Keyboard",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Keyboard.html",
+    "fetched": true
+  },
+  {
+    "name": "KeyboardEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/KeyboardEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "Mouse",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Mouse.html",
+    "fetched": true
+  },
+  {
+    "name": "MouseEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MouseEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "Pose",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Pose.html",
+    "fetched": false
+  },
+  {
+    "name": "Touch",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Touch.html",
+    "fetched": false
+  },
+  {
+    "name": "TouchDevice",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TouchDevice.html",
+    "fetched": true
+  },
+  {
+    "name": "TouchEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TouchEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_0.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_1.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_2.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_3.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_4.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_5.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_6",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_6.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_7.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_8.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_9",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_9.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_A",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_A.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_ADD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_ADD.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_ALT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_ALT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_B",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_B.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_BACK_SLASH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_BACK_SLASH.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_BACKSPACE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_BACKSPACE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_C",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_C.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_CAPS_LOCK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_CAPS_LOCK.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_CLOSE_BRACKET",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_CLOSE_BRACKET.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_COMMA",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_COMMA.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_CONTEXT_MENU",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_CONTEXT_MENU.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_CONTROL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_CONTROL.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_D",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_D.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_DECIMAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_DECIMAL.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_DELETE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_DELETE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_DIVIDE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_DIVIDE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_DOWN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_DOWN.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_E",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_E.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_END",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_END.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_ENTER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_ENTER.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_EQUAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_EQUAL.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_ESCAPE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_ESCAPE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F1.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F10",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F10.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F11",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F11.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F12",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F12.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F2.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F3.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F4.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F5.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F6",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F6.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F7.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F8.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_F9",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_F9.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_G",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_G.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_H",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_H.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_HOME",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_HOME.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_I",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_I.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_INSERT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_INSERT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_J",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_J.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_K",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_K.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_L",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_L.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_M",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_M.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_META",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_META.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_MULTIPLY",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_MULTIPLY.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_N",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_N.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_0",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_0.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_1.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_2.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_3.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_4.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_5",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_5.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_6",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_6.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_7",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_7.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_8.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_NUMPAD_9",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_NUMPAD_9.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_O",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_O.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_OPEN_BRACKET",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_OPEN_BRACKET.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_P",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_P.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_PAGE_DOWN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_PAGE_DOWN.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_PAGE_UP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_PAGE_UP.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_PAUSE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_PAUSE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_PERIOD",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_PERIOD.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_PRINT_SCREEN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_PRINT_SCREEN.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_Q",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_Q.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_R",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_R.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_RETURN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_RETURN.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_S",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_S.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SEMICOLON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SEMICOLON.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SEPARATOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SEPARATOR.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SHIFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SHIFT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SLASH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SLASH.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SPACE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SPACE.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_SUBTRACT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_SUBTRACT.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_T",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_T.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_TAB",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_TAB.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_U.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_UP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_UP.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_V",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_V.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_W",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_W.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_WINDOWS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_WINDOWS.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_X.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_Y",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_Y.html",
+    "fetched": false
+  },
+  {
+    "name": "KEY_Z",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/KEY_Z.html",
+    "fetched": false
+  },
+  {
+    "name": "MOUSEBUTTON_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/MOUSEBUTTON_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "MOUSEBUTTON_MIDDLE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/MOUSEBUTTON_MIDDLE.html",
+    "fetched": false
+  },
+  {
+    "name": "MOUSEBUTTON_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/MOUSEBUTTON_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "MOUSEBUTTON_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/MOUSEBUTTON_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_2.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_3.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_4.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_DOWN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_DOWN.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_FACE_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_FACE_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_FACE_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_FACE_2.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_FACE_3",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_FACE_3.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_FACE_4",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_FACE_4.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_L_SHOULDER_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_L_SHOULDER_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_L_SHOULDER_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_L_SHOULDER_2.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_L_STICK_BUTTON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_L_STICK_BUTTON.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_L_STICK_X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_L_STICK_X.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_L_STICK_Y",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_L_STICK_Y.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_R_SHOULDER_1",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_R_SHOULDER_1.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_R_SHOULDER_2",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_R_SHOULDER_2.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_R_STICK_BUTTON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_R_STICK_BUTTON.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_R_STICK_X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_R_STICK_X.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_R_STICK_Y",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_R_STICK_Y.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_SELECT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_SELECT.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_START",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_START.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_UP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_UP.html",
+    "fetched": false
+  },
+  {
+    "name": "PAD_VENDOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/PAD_VENDOR.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_A",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_A.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_B",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_B.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_SQUEEZE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_SQUEEZE.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_STICK_BUTTON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_STICK_BUTTON.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_STICK_X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_STICK_X.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_STICK_Y",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_STICK_Y.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_TOUCHPAD_BUTTON",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_TOUCHPAD_BUTTON.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_TOUCHPAD_X",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_TOUCHPAD_X.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_TOUCHPAD_Y",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_TOUCHPAD_Y.html",
+    "fetched": false
+  },
+  {
+    "name": "XRPAD_TRIGGER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRPAD_TRIGGER.html",
+    "fetched": false
+  },
+  {
+    "name": "getTouchTargetCoords",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/getTouchTargetCoords.html",
+    "fetched": false
+  },
+  {
+    "name": "InputConsumer",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/InputConsumer.html",
+    "fetched": false
+  },
+  {
+    "name": "InputController",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/InputController.html",
+    "fetched": false
+  },
+  {
+    "name": "FlyController",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/FlyController.html",
+    "fetched": false
+  },
+  {
+    "name": "FocusController",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/FocusController.html",
+    "fetched": false
+  },
+  {
+    "name": "OrbitController",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/OrbitController.html",
+    "fetched": false
+  },
+  {
+    "name": "DualGestureSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/DualGestureSource.html",
+    "fetched": false
+  },
+  {
+    "name": "GamepadSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GamepadSource.html",
+    "fetched": false
+  },
+  {
+    "name": "InputDelta",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/InputDelta.html",
+    "fetched": false
+  },
+  {
+    "name": "InputFrame",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/InputFrame.html",
+    "fetched": false
+  },
+  {
+    "name": "InputSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/InputSource.html",
+    "fetched": false
+  },
+  {
+    "name": "KeyboardMouseSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/KeyboardMouseSource.html",
+    "fetched": false
+  },
+  {
+    "name": "MultiTouchSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MultiTouchSource.html",
+    "fetched": false
+  },
+  {
+    "name": "SingleGestureSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SingleGestureSource.html",
+    "fetched": false
+  },
+  {
+    "name": "BoundingBox",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BoundingBox.html",
+    "fetched": true
+  },
+  {
+    "name": "BoundingSphere",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BoundingSphere.html",
+    "fetched": true
+  },
+  {
+    "name": "Color",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Color.html",
+    "fetched": true
+  },
+  {
+    "name": "Curve",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Curve.html",
+    "fetched": false
+  },
+  {
+    "name": "CurveSet",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CurveSet.html",
+    "fetched": false
+  },
+  {
+    "name": "FloatPacking",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/FloatPacking.html",
+    "fetched": false
+  },
+  {
+    "name": "Frustum",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Frustum.html",
+    "fetched": false
+  },
+  {
+    "name": "Kernel",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Kernel.html",
+    "fetched": false
+  },
+  {
+    "name": "Mat3",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Mat3.html",
+    "fetched": false
+  },
+  {
+    "name": "Mat4",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Mat4.html",
+    "fetched": true
+  },
+  {
+    "name": "OrientedBox",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/OrientedBox.html",
+    "fetched": false
+  },
+  {
+    "name": "Plane",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Plane.html",
+    "fetched": true
+  },
+  {
+    "name": "Quat",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Quat.html",
+    "fetched": true
+  },
+  {
+    "name": "Ray",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Ray.html",
+    "fetched": true
+  },
+  {
+    "name": "Tri",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Tri.html",
+    "fetched": false
+  },
+  {
+    "name": "Vec2",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Vec2.html",
+    "fetched": true
+  },
+  {
+    "name": "Vec3",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Vec3.html",
+    "fetched": true
+  },
+  {
+    "name": "Vec4",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Vec4.html",
+    "fetched": true
+  },
+  {
+    "name": "CURVE_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CURVE_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "CURVE_SMOOTHSTEP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CURVE_SMOOTHSTEP.html",
+    "fetched": false
+  },
+  {
+    "name": "CURVE_SPLINE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CURVE_SPLINE.html",
+    "fetched": false
+  },
+  {
+    "name": "CURVE_STEP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/CURVE_STEP.html",
+    "fetched": false
+  },
+  {
+    "name": "AppBase",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AppBase.html",
+    "fetched": false
+  },
+  {
+    "name": "Application",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Application.html",
+    "fetched": true
+  },
+  {
+    "name": "ApplicationStats",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ApplicationStats.html",
+    "fetched": false
+  },
+  {
+    "name": "AppOptions",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AppOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "BasisParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/BasisParser.html",
+    "fetched": false
+  },
+  {
+    "name": "Component",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Component.html",
+    "fetched": false
+  },
+  {
+    "name": "ComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ComponentSystemRegistry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ComponentSystemRegistry.html",
+    "fetched": false
+  },
+  {
+    "name": "Compute",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Compute.html",
+    "fetched": false
+  },
+  {
+    "name": "ConeBaseGeometry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ConeBaseGeometry.html",
+    "fetched": false
+  },
+  {
+    "name": "DdsParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/DdsParser.html",
+    "fetched": false
+  },
+  {
+    "name": "Entity",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Entity.html",
+    "fetched": false
+  },
+  {
+    "name": "EventHandle",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/EventHandle.html",
+    "fetched": false
+  },
+  {
+    "name": "EventHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/EventHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "GraphNode",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/GraphNode.html",
+    "fetched": true
+  },
+  {
+    "name": "HdrParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/HdrParser.html",
+    "fetched": false
+  },
+  {
+    "name": "Http",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Http.html",
+    "fetched": true
+  },
+  {
+    "name": "I18n",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/I18n.html",
+    "fetched": true
+  },
+  {
+    "name": "ImgParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ImgParser.html",
+    "fetched": false
+  },
+  {
+    "name": "Ktx2Parser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Ktx2Parser.html",
+    "fetched": false
+  },
+  {
+    "name": "KtxParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/KtxParser.html",
+    "fetched": false
+  },
+  {
+    "name": "MiniStats",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/MiniStats.html",
+    "fetched": false
+  },
+  {
+    "name": "RefCountedObject",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RefCountedObject.html",
+    "fetched": false
+  },
+  {
+    "name": "ResourceHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ResourceHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "ResourceLoader",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ResourceLoader.html",
+    "fetched": false
+  },
+  {
+    "name": "Tags",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Tags.html",
+    "fetched": false
+  },
+  {
+    "name": "Template",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Template.html",
+    "fetched": false
+  },
+  {
+    "name": "TextureParser",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/TextureParser.html",
+    "fetched": false
+  },
+  {
+    "name": "Trigger",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Trigger.html",
+    "fetched": false
+  },
+  {
+    "name": "WasmModule",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/WasmModule.html",
+    "fetched": false
+  },
+  {
+    "name": "ArcShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ArcShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "ArrowShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ArrowShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "AttributeDescription",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/AttributeDescription.html",
+    "fetched": false
+  },
+  {
+    "name": "AttributeSchema",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/AttributeSchema.html",
+    "fetched": false
+  },
+  {
+    "name": "Bloom",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Bloom.html",
+    "fetched": false
+  },
+  {
+    "name": "BoxLineShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/BoxLineShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "BoxShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/BoxShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "ChunkValidation",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ChunkValidation.html",
+    "fetched": false
+  },
+  {
+    "name": "ColorEnhance",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ColorEnhance.html",
+    "fetched": false
+  },
+  {
+    "name": "ColorLUT",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ColorLUT.html",
+    "fetched": false
+  },
+  {
+    "name": "Dof",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Dof.html",
+    "fetched": false
+  },
+  {
+    "name": "Fringing",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Fringing.html",
+    "fetched": false
+  },
+  {
+    "name": "GizmoTheme",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/GizmoTheme.html",
+    "fetched": false
+  },
+  {
+    "name": "Grading",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Grading.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatOctreeNodeLod",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/GSplatOctreeNodeLod.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatProcessorBinding",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/GSplatProcessorBinding.html",
+    "fetched": false
+  },
+  {
+    "name": "GSplatStreamDescriptor",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/GSplatStreamDescriptor.html",
+    "fetched": false
+  },
+  {
+    "name": "MiniStatsGraphOptions",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/MiniStatsGraphOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "MiniStatsOptions",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/MiniStatsOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "MiniStatsProcessorOptions",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/MiniStatsProcessorOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "MiniStatsSizeOptions",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/MiniStatsSizeOptions.html",
+    "fetched": false
+  },
+  {
+    "name": "PlaneShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/PlaneShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "PlyElement",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/PlyElement.html",
+    "fetched": false
+  },
+  {
+    "name": "PlyProperty",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/PlyProperty.html",
+    "fetched": false
+  },
+  {
+    "name": "Rendering",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Rendering.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptInitializationArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ScriptInitializationArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "ShaderDesc",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ShaderDesc.html",
+    "fetched": false
+  },
+  {
+    "name": "ShaderVariantParams",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ShaderVariantParams.html",
+    "fetched": false
+  },
+  {
+    "name": "ShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/ShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "SphereShapeArgs",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/SphereShapeArgs.html",
+    "fetched": false
+  },
+  {
+    "name": "Ssao",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Ssao.html",
+    "fetched": false
+  },
+  {
+    "name": "Taa",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Taa.html",
+    "fetched": false
+  },
+  {
+    "name": "Vignette",
+    "category": "Interfaces",
+    "url": "https://api.playcanvas.com/engine/interfaces/Vignette.html",
+    "fetched": false
+  },
+  {
+    "name": "AddParserCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/AddParserCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "AssetReadyCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/AssetReadyCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "BundlesFilterCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/BundlesFilterCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "CalculateMatrixCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/CalculateMatrixCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "CalculateSortDistanceCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/CalculateSortDistanceCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ChangeSceneCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ChangeSceneCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ConfigureAppCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ConfigureAppCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "CreateScreenCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/CreateScreenCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "DataType",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/DataType.html",
+    "fetched": false
+  },
+  {
+    "name": "FilterAssetCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/FilterAssetCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "FindNodeCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/FindNodeCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ForEachNodeCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ForEachNodeCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "GizmoAxis",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/GizmoAxis.html",
+    "fetched": false
+  },
+  {
+    "name": "GizmoDragMode",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/GizmoDragMode.html",
+    "fetched": false
+  },
+  {
+    "name": "GizmoSpace",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/GizmoSpace.html",
+    "fetched": false
+  },
+  {
+    "name": "HandleEventCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/HandleEventCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "HttpResponseCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/HttpResponseCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LoadAssetCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LoadAssetCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LoadHierarchyCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LoadHierarchyCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LoadSceneCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LoadSceneCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LoadSceneDataCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LoadSceneDataCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LoadSettingsCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LoadSettingsCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "LockMouseCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/LockMouseCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "MakeTickCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/MakeTickCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ModuleErrorCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ModuleErrorCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ModuleInstanceCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ModuleInstanceCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "PreloadAppCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/PreloadAppCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ResourceHandlerCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ResourceHandlerCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "ResourceLoaderCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/ResourceLoaderCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "UpdateShaderCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/UpdateShaderCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrAnchorCreateCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrAnchorCreateCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrAnchorForgetCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrAnchorForgetCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrAnchorPersistCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrAnchorPersistCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrErrorCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrErrorCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrHitTestStartCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrHitTestStartCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "XrRoomCaptureCallback",
+    "category": "Types",
+    "url": "https://api.playcanvas.com/engine/types/XrRoomCaptureCallback.html",
+    "fetched": false
+  },
+  {
+    "name": "FILLMODE_FILL_WINDOW",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILLMODE_FILL_WINDOW.html",
+    "fetched": false
+  },
+  {
+    "name": "FILLMODE_KEEP_ASPECT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILLMODE_KEEP_ASPECT.html",
+    "fetched": false
+  },
+  {
+    "name": "FILLMODE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FILLMODE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "RESOLUTION_AUTO",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/RESOLUTION_AUTO.html",
+    "fetched": false
+  },
+  {
+    "name": "RESOLUTION_FIXED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/RESOLUTION_FIXED.html",
+    "fetched": false
+  },
+  {
+    "name": "revision",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/revision.html",
+    "fetched": false
+  },
+  {
+    "name": "version",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/version.html",
+    "fetched": false
+  },
+  {
+    "name": "basisInitialize",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/basisInitialize.html",
+    "fetched": false
+  },
+  {
+    "name": "dracoDecode",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/dracoDecode.html",
+    "fetched": false
+  },
+  {
+    "name": "dracoInitialize",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/dracoInitialize.html",
+    "fetched": false
+  },
+  {
+    "name": "CollisionComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CollisionComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "CollisionComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/CollisionComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ContactPoint",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ContactPoint.html",
+    "fetched": false
+  },
+  {
+    "name": "ContactResult",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ContactResult.html",
+    "fetched": false
+  },
+  {
+    "name": "RaycastResult",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RaycastResult.html",
+    "fetched": false
+  },
+  {
+    "name": "RigidBodyComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RigidBodyComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "RigidBodyComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/RigidBodyComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "SingleContactResult",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SingleContactResult.html",
+    "fetched": false
+  },
+  {
+    "name": "BODYTYPE_DYNAMIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BODYTYPE_DYNAMIC.html",
+    "fetched": false
+  },
+  {
+    "name": "BODYTYPE_KINEMATIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BODYTYPE_KINEMATIC.html",
+    "fetched": false
+  },
+  {
+    "name": "BODYTYPE_STATIC",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BODYTYPE_STATIC.html",
+    "fetched": false
+  },
+  {
+    "name": "Script",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Script.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptAttributes",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptAttributes.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "ScriptRegistry",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptRegistry.html",
+    "fetched": true
+  },
+  {
+    "name": "ScriptType",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScriptType.html",
+    "fetched": false
+  },
+  {
+    "name": "createScript",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/createScript.html",
+    "fetched": false
+  },
+  {
+    "name": "registerScript",
+    "category": "Functions",
+    "url": "https://api.playcanvas.com/engine/functions/registerScript.html",
+    "fetched": false
+  },
+  {
+    "name": "AudioHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AudioHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "AudioListenerComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AudioListenerComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "AudioListenerComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/AudioListenerComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "Sound",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Sound.html",
+    "fetched": false
+  },
+  {
+    "name": "SoundComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "SoundComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "SoundInstance",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundInstance.html",
+    "fetched": false
+  },
+  {
+    "name": "SoundInstance3d",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundInstance3d.html",
+    "fetched": false
+  },
+  {
+    "name": "SoundManager",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundManager.html",
+    "fetched": false
+  },
+  {
+    "name": "SoundSlot",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/SoundSlot.html",
+    "fetched": false
+  },
+  {
+    "name": "DISTANCE_EXPONENTIAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISTANCE_EXPONENTIAL.html",
+    "fetched": false
+  },
+  {
+    "name": "DISTANCE_INVERSE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISTANCE_INVERSE.html",
+    "fetched": false
+  },
+  {
+    "name": "DISTANCE_LINEAR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/DISTANCE_LINEAR.html",
+    "fetched": false
+  },
+  {
+    "name": "ButtonComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ButtonComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "ButtonComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ButtonComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementComponent.html",
+    "fetched": true
+  },
+  {
+    "name": "ElementComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementDragHelper",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementDragHelper.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementInput",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementInput.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementInputEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementInputEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementMouseEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementMouseEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementSelectEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementSelectEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "ElementTouchEvent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ElementTouchEvent.html",
+    "fetched": false
+  },
+  {
+    "name": "Font",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/Font.html",
+    "fetched": false
+  },
+  {
+    "name": "FontHandler",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/FontHandler.html",
+    "fetched": false
+  },
+  {
+    "name": "LayoutChildComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LayoutChildComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "LayoutChildComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LayoutChildComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "LayoutGroupComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LayoutGroupComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "LayoutGroupComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/LayoutGroupComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ScreenComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScreenComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ScreenComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScreenComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ScrollbarComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScrollbarComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ScrollbarComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScrollbarComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "ScrollViewComponent",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScrollViewComponent.html",
+    "fetched": false
+  },
+  {
+    "name": "ScrollViewComponentSystem",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/ScrollViewComponentSystem.html",
+    "fetched": false
+  },
+  {
+    "name": "BUTTON_TRANSITION_MODE_SPRITE_CHANGE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUTTON_TRANSITION_MODE_SPRITE_CHANGE.html",
+    "fetched": false
+  },
+  {
+    "name": "BUTTON_TRANSITION_MODE_TINT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/BUTTON_TRANSITION_MODE_TINT.html",
+    "fetched": false
+  },
+  {
+    "name": "ELEMENTTYPE_GROUP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ELEMENTTYPE_GROUP.html",
+    "fetched": false
+  },
+  {
+    "name": "ELEMENTTYPE_IMAGE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ELEMENTTYPE_IMAGE.html",
+    "fetched": false
+  },
+  {
+    "name": "ELEMENTTYPE_TEXT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/ELEMENTTYPE_TEXT.html",
+    "fetched": false
+  },
+  {
+    "name": "FITMODE_CONTAIN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITMODE_CONTAIN.html",
+    "fetched": false
+  },
+  {
+    "name": "FITMODE_COVER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITMODE_COVER.html",
+    "fetched": false
+  },
+  {
+    "name": "FITMODE_STRETCH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITMODE_STRETCH.html",
+    "fetched": false
+  },
+  {
+    "name": "FITTING_BOTH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITTING_BOTH.html",
+    "fetched": false
+  },
+  {
+    "name": "FITTING_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITTING_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "FITTING_SHRINK",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITTING_SHRINK.html",
+    "fetched": false
+  },
+  {
+    "name": "FITTING_STRETCH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/FITTING_STRETCH.html",
+    "fetched": false
+  },
+  {
+    "name": "SCALEMODE_BLEND",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCALEMODE_BLEND.html",
+    "fetched": false
+  },
+  {
+    "name": "SCALEMODE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCALEMODE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "SCROLL_MODE_BOUNCE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCROLL_MODE_BOUNCE.html",
+    "fetched": false
+  },
+  {
+    "name": "SCROLL_MODE_CLAMP",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCROLL_MODE_CLAMP.html",
+    "fetched": false
+  },
+  {
+    "name": "SCROLL_MODE_INFINITE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCROLL_MODE_INFINITE.html",
+    "fetched": false
+  },
+  {
+    "name": "SCROLLBAR_VISIBILITY_SHOW_ALWAYS",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCROLLBAR_VISIBILITY_SHOW_ALWAYS.html",
+    "fetched": false
+  },
+  {
+    "name": "SCROLLBAR_VISIBILITY_SHOW_WHEN_REQUIRED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/SCROLLBAR_VISIBILITY_SHOW_WHEN_REQUIRED.html",
+    "fetched": false
+  },
+  {
+    "name": "XrAnchor",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrAnchor.html",
+    "fetched": false
+  },
+  {
+    "name": "XrAnchors",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrAnchors.html",
+    "fetched": false
+  },
+  {
+    "name": "XrDomOverlay",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrDomOverlay.html",
+    "fetched": false
+  },
+  {
+    "name": "XrFinger",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrFinger.html",
+    "fetched": false
+  },
+  {
+    "name": "XrHand",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrHand.html",
+    "fetched": false
+  },
+  {
+    "name": "XrHitTest",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrHitTest.html",
+    "fetched": false
+  },
+  {
+    "name": "XrHitTestSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrHitTestSource.html",
+    "fetched": false
+  },
+  {
+    "name": "XrImageTracking",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrImageTracking.html",
+    "fetched": false
+  },
+  {
+    "name": "XrInput",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrInput.html",
+    "fetched": false
+  },
+  {
+    "name": "XrInputSource",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrInputSource.html",
+    "fetched": false
+  },
+  {
+    "name": "XrJoint",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrJoint.html",
+    "fetched": false
+  },
+  {
+    "name": "XrLightEstimation",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrLightEstimation.html",
+    "fetched": false
+  },
+  {
+    "name": "XrManager",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrManager.html",
+    "fetched": true
+  },
+  {
+    "name": "XrMesh",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrMesh.html",
+    "fetched": false
+  },
+  {
+    "name": "XrMeshDetection",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrMeshDetection.html",
+    "fetched": false
+  },
+  {
+    "name": "XrPlane",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrPlane.html",
+    "fetched": false
+  },
+  {
+    "name": "XrPlaneDetection",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrPlaneDetection.html",
+    "fetched": false
+  },
+  {
+    "name": "XrTrackedImage",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrTrackedImage.html",
+    "fetched": false
+  },
+  {
+    "name": "XrView",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrView.html",
+    "fetched": false
+  },
+  {
+    "name": "XrViews",
+    "category": "Classes",
+    "url": "https://api.playcanvas.com/engine/classes/XrViews.html",
+    "fetched": false
+  },
+  {
+    "name": "XRDEPTHSENSINGFORMAT_F32",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRDEPTHSENSINGFORMAT_F32.html",
+    "fetched": false
+  },
+  {
+    "name": "XRDEPTHSENSINGFORMAT_L8A8",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRDEPTHSENSINGFORMAT_L8A8.html",
+    "fetched": false
+  },
+  {
+    "name": "XRDEPTHSENSINGFORMAT_R16U",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRDEPTHSENSINGFORMAT_R16U.html",
+    "fetched": false
+  },
+  {
+    "name": "XRDEPTHSENSINGUSAGE_CPU",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRDEPTHSENSINGUSAGE_CPU.html",
+    "fetched": false
+  },
+  {
+    "name": "XRDEPTHSENSINGUSAGE_GPU",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRDEPTHSENSINGUSAGE_GPU.html",
+    "fetched": false
+  },
+  {
+    "name": "XREYE_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XREYE_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "XREYE_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XREYE_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "XREYE_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XREYE_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "XRHAND_LEFT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRHAND_LEFT.html",
+    "fetched": false
+  },
+  {
+    "name": "XRHAND_NONE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRHAND_NONE.html",
+    "fetched": false
+  },
+  {
+    "name": "XRHAND_RIGHT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRHAND_RIGHT.html",
+    "fetched": false
+  },
+  {
+    "name": "XRSPACE_BOUNDEDFLOOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRSPACE_BOUNDEDFLOOR.html",
+    "fetched": false
+  },
+  {
+    "name": "XRSPACE_LOCAL",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRSPACE_LOCAL.html",
+    "fetched": false
+  },
+  {
+    "name": "XRSPACE_LOCALFLOOR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRSPACE_LOCALFLOOR.html",
+    "fetched": false
+  },
+  {
+    "name": "XRSPACE_UNBOUNDED",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRSPACE_UNBOUNDED.html",
+    "fetched": false
+  },
+  {
+    "name": "XRSPACE_VIEWER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRSPACE_VIEWER.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTARGETRAY_GAZE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTARGETRAY_GAZE.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTARGETRAY_POINTER",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTARGETRAY_POINTER.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTARGETRAY_SCREEN",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTARGETRAY_SCREEN.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTRACKABLE_MESH",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTRACKABLE_MESH.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTRACKABLE_PLANE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTRACKABLE_PLANE.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTRACKABLE_POINT",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTRACKABLE_POINT.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTYPE_AR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTYPE_AR.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTYPE_INLINE",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTYPE_INLINE.html",
+    "fetched": false
+  },
+  {
+    "name": "XRTYPE_VR",
+    "category": "Variables",
+    "url": "https://api.playcanvas.com/engine/variables/XRTYPE_VR.html",
+    "fetched": false
+  }
+]
